@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamster Banner Animation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: #f0fdf4;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        h1 {
+            color: #065f46;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        p {
+            color: #047857;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        #hamsterBannerContainer {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            height: 200px;
+            background: #ecfdf5;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        #bannerHamstersContainer {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+        }
+
+        #bannerCat {
+            position: absolute;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hamster Banner</h1>
+    <p>Trascina i criceti con il mouse! Aspetta che appaia il gatto...</p>
+
+    <div id="hamsterBannerContainer">
+        <div id="bannerHamstersContainer"></div>
+        <div id="bannerCat"></div>
+    </div>
+
+    <script src="cat"></script>
+    <script>
+        // Initialize the banner when the page loads
+        document.addEventListener('DOMContentLoaded', initHamsterBanner);
+    </script>
+</body>
+</html>
